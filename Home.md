@@ -12,3 +12,8 @@ Welcome to the MovieWEB wiki!
 
 * DB Table 설계
 * Web page 구성
+
+
+***
+
+김재현, 김재훈, 이규행
