@@ -4,7 +4,7 @@ Welcome to the MovieWEB wiki!
 ***
 ## DB파일 생성
 
-![DBimg](https://user-images.githubusercontent.com/80493595/162189347-6c7e3e91-6b03-40cb-9be3-2993fb539d61.PNG)
+![DBimg](https://user-images.githubusercontent.com/80493595/162190650-cc94b3d9-5964-4ab3-8eac-1d6738ae7859.PNG)
 
 ## WEBPage 기본 구성도
 
