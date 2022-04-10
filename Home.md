@@ -8,7 +8,10 @@ Welcome to the MovieWEB wiki!
 
 ## WEBPage 기본 구성도
 
-![webpage ng](https://user-images.githubusercontent.com/80493595/162190407-4c02d28c-543d-4166-9124-43b39c23accf.PNG)
+![image](https://user-images.githubusercontent.com/63606356/162609302-ed9b6021-6fbd-48e7-b27c-43c87da8408e.png)
+![image](https://user-images.githubusercontent.com/63606356/162609317-2641fb65-864e-4eb9-94df-4c6fd9f1402d.png)
+![image](https://user-images.githubusercontent.com/63606356/162609326-efc617ce-d6f6-47b1-9720-9d48a5b1f0a2.png)
+
 
 * DB Table 설계
 * Web page 구성
