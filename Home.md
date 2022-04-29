@@ -1,4 +1,13 @@
 Welcome to the MovieWEB wiki!
+### 2022.4.28
+
+***
+* ![image](https://user-images.githubusercontent.com/63606356/165902007-bae09618-149c-4c45-bf99-bb5e8a98131a.png)
+* 홈페이지 레이아웃 수정중
+* 개인 공부
+* DB테이블 구성 및 연결
+
+
 ### 2022.4.27
 
 ***
@@ -33,12 +42,5 @@ Welcome to the MovieWEB wiki!
    - id 쿠키 기억
 * 개인공부
 김재현, 김재훈, 이규행
-
-
-> 2022.04.28
-* ![image](https://user-images.githubusercontent.com/63606356/165902007-bae09618-149c-4c45-bf99-bb5e8a98131a.png)
-* 홈페이지 레이아웃 수정중
-* 개인 공부
-* DB테이블 구성 및 연결
 
 
