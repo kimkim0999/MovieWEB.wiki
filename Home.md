@@ -8,7 +8,7 @@ Welcome to the MovieWEB wiki!
 
 ## WEBPage 기본 구성도
 
-![image](https://user-images.githubusercontent.com/63606356/162609302-ed9b6021-6fbd-48e7-b27c-43c87da8408e.png)
+![image](https://user-images.githubusercontent.com/63606356/165902173-c7c63cec-17fe-448d-8bab-24b68a46478e.png)
 ![image](https://user-images.githubusercontent.com/63606356/162609317-2641fb65-864e-4eb9-94df-4c6fd9f1402d.png)
 ![image](https://user-images.githubusercontent.com/63606356/165902007-bae09618-149c-4c45-bf99-bb5e8a98131a.png)
 
