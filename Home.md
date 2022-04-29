@@ -10,7 +10,8 @@ Welcome to the MovieWEB wiki!
 
 ![image](https://user-images.githubusercontent.com/63606356/165902173-c7c63cec-17fe-448d-8bab-24b68a46478e.png)
 ![image](https://user-images.githubusercontent.com/63606356/162609317-2641fb65-864e-4eb9-94df-4c6fd9f1402d.png)
-![image](https://user-images.githubusercontent.com/63606356/165902007-bae09618-149c-4c45-bf99-bb5e8a98131a.png)
+![image](https://user-images.githubusercontent.com/63606356/165902872-30aae1c2-925c-47c4-acdb-17bba3fa3f86.png)
+
 
 
 
@@ -35,6 +36,7 @@ Welcome to the MovieWEB wiki!
 
 
 > 2022.04.28
+* ![image](https://user-images.githubusercontent.com/63606356/165902007-bae09618-149c-4c45-bf99-bb5e8a98131a.png)
 * 홈페이지 레이아웃 수정중
 * 개인 공부
 * DB테이블 구성 및 연결
