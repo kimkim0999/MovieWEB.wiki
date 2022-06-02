@@ -1,4 +1,11 @@
 Welcome to the MovieWEB wiki!
+### 2022.06.02
+
+***
+![KakaoTalk_20220602_163156687](https://user-images.githubusercontent.com/80493595/171578044-ff1e33a9-78cf-49aa-9421-c120f365713e.png)
+* 수정 프로젝트 개발 중 최종 회의
+* ppt제작
+
 ### 2022.4.28
 
 ***
